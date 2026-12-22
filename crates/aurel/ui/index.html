@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>AUREL</title>
+<link rel="stylesheet" href="/tokens.css">
+<link rel="stylesheet" href="/app.css">
+<body class="shell">
+<aside class="sidebar">
+  <header><button id="toggle" class="icon" data-icon="panel" aria-label="Collapse sidebar" aria-expanded="true"></button></header>
+  <div id="tabs" role="tablist" aria-label="Tabs" aria-orientation="vertical"><span id="pill" aria-hidden="true"></span></div>
+  <button id="new-tab" data-icon="plus"><span>New tab</span></button>
+  <footer><button id="settings" class="icon" data-icon="settings" aria-label="Settings"></button></footer>
+</aside>
+
+<nav class="toolbar" aria-label="Browser">
+  <div class="nav">
+    <button id="back" class="icon" data-icon="back" aria-label="Back"></button>
+    <button id="forward" class="icon" data-icon="forward" aria-label="Forward"></button>
+    <button id="reload" class="icon" data-icon="reload" aria-label="Reload"></button>
+  </div>
+  <form id="address" class="field" autocomplete="off">
+    <button type="button" class="engine" aria-label="Choose search engine"></button>
+    <span id="security" role="img"></span>
+    <input type="text" spellcheck="false" placeholder="Search or enter address" aria-label="Address">
+    <button id="bookmark" type="button" class="icon" data-icon="star" aria-label="Bookmark this page" aria-pressed="false"></button>
+  </form>
+  <div class="actions">
+    <button id="menu" class="icon" data-icon="menu" aria-label="Menu" aria-haspopup="menu" aria-expanded="false"></button>
+    <button class="window-button" data-cmd="minimize" aria-label="Minimize">&#xE921;</button>
+    <button class="window-button" data-cmd="maximize" aria-label="Maximize" id="maximize">&#xE922;</button>
+    <button class="window-button close" data-cmd="closeWindow" aria-label="Close">&#xE8BB;</button>
+  </div>
+  <i id="horizon"></i>
+</nav>
+
+<main id="content">
+  <section id="home" hidden>
+    <img id="logo" src="/logo.svg" alt="AUREL" draggable="false">
+    <form id="search" class="field" autocomplete="off">
+      <button type="button" class="engine" aria-label="Choose search engine"></button>
+      <input type="text" spellcheck="false" aria-label="Search">
+    </form>
+    <div class="shortcuts">
+      <button data-sheet="history" data-icon="clock">History</button>
+      <button data-sheet="bookmarks" data-icon="star">Bookmarks</button>
+      <button data-sheet="clear" data-icon="trash">Clear data</button>
+    </div>
+  </section>
+  <section id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" tabindex="-1" hidden>
+    <header><h1 id="sheet-title"></h1><button id="sheet-close" class="icon" data-icon="close" aria-label="Close"></button></header>
+    <div id="sheet-body"></div>
+  </section>
+</main>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+AUREL contains software made by others.
+
+Chromium and the Chromium Embedded Framework (CEF)
+  Their licences and those of everything they include are in CREDITS.html, next to this file.
+Lucide icons, https://lucide.dev, ISC licence
+  Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted,
+  provided that the above copyright notice and this permission notice appear in all copies.
+  Copyright (c) Lucide Contributors. Parts are from Feather, Copyright (c) Cole Bemis, MIT licence.
+cef-rs, rusqlite, serde, url, windows-rs and the Rust standard library, MIT or Apache 2.0 licence
+SQLite, public domain
+
+Google, Bing, DuckDuckGo, Brave and Ecosia and their logos belong to their owners, who are not connected to AUREL.

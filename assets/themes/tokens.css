@@ -1,0 +1,47 @@
+/* AUREL design tokens. Run tools/check_contrast.py after any colour or alpha change. */
+:root {
+  --font: "Segoe UI Variable Text", "Segoe UI", sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", sans-serif;
+
+  /* A critically damped spring: quick start, soft landing, no bounce. */
+  --ease: linear(0, 0.04, 0.13, 0.241, 0.355, 0.463, 0.559, 0.642, 0.713, 0.771, 0.819, 0.857, 0.888, 0.913, 0.932, 0.948, 0.96, 0.969, 0.976, 0.982, 0.986, 0.989, 0.992, 0.994, 1);
+  --fast: 120ms;
+  --medium: 240ms;
+  --slow: 320ms;
+}
+
+/* shell is the window, over the Windows blur. page is the frame web pages sit in.
+   control is the fill of fields and buttons, accent is for focus and loading, accent-fill goes under white text. */
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --shell: rgba(243, 243, 245, .91);
+  --page: #FFFFFF;
+  --popup: rgba(248, 248, 250, .88);
+  --control: rgba(0, 0, 0, .045);
+  --control-hover: rgba(0, 0, 0, .08);
+  --segment: #FFFFFF;
+  --switch-off: rgba(0, 0, 0, .22);
+  --text: #1D1D1F;
+  --text-secondary: #505055;
+  --accent: #0A73E0;
+  --accent-fill: #0A66CC;
+  --accent-text: #0A4FA0;
+  --warning: #8F2F08;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --shell: rgba(28, 28, 30, .92);
+  --page: #1C1C1E;
+  --popup: rgba(38, 38, 40, .93);
+  --control: rgba(255, 255, 255, .065);
+  --control-hover: rgba(255, 255, 255, .11);
+  --segment: rgba(255, 255, 255, .16);
+  --switch-off: rgba(255, 255, 255, .24);
+  --text: #F5F5F7;
+  --text-secondary: #BEBEC3;
+  --accent: #3D9BFF;
+  --accent-fill: #0A66CC;
+  --accent-text: #9CCCFF;
+  --warning: #FFB08A;
+}

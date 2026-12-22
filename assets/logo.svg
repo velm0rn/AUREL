@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AUREL">
+<!-- AUREL's logo inside the app. To change it: python tools/set_logo.py my-logo.png -->
+<style>path { fill: #1D1D1F } @media (prefers-color-scheme: dark) { path { fill: #F5F5F7 } }</style>
+<path d="M26.6 8H37.4L50.4 40H42V34a10 10 0 0 0-20 0V40H13.6Z"/><path fill-opacity="0.5" d="M12 44H22V56H7.1ZM42 44H52L56.9 56H42Z"/></svg>

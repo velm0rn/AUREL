@@ -31,7 +31,7 @@ Designed to strip away the bloat, protect your privacy, and look good doing it.
 
 ## 📥 Download
 
-Grab the latest Windows installer directly from the [Releases](https://github.com/YOUR-USERNAME/YOUR-REPO/releases/latest) page:
+Grab the latest Windows installer directly from the [Releases](https://github.com/velm0rn/AUREL/releases/latest) page:
 
 1. Download **`aurel setup.exe`** from the latest release.
 2. Run the installer and follow the on-screen steps.
@@ -42,6 +42,6 @@ Grab the latest Windows installer directly from the [Releases](https://github.co
 Make sure you have [Rust](https://rustup.rs/) installed, then clone and build the project:
 
 ```bash
-git clone [https://github.com/YOUR-USERNAME/YOUR-REPO.git](https://github.com/YOUR-USERNAME/YOUR-REPO.git)
-cd YOUR-REPO
+git clone [https://github.com/YOUR-USERNAME/YOUR-REPO.git](https://github.com/velm0rn/AUREL.git)
+cd AUREL
 cargo build --release
